@@ -16,9 +16,9 @@ Unless otherwise stated, all meetings are at 13:00 ET.  Special times will be ar
 | ------------- | -----------
 | 2023-07-03    | UTI:  Bounds & Keywords
 | 2023-07-10    | *No meeting*
-| 2023-07-17    | UTI:  Bounds & Keywords
+| 2023-07-17    | UTI: kind and rank constants
 | 2023-07-18 23:00 GMT    | Special meeting time: Simplified templates and succinct overloads
-| 2023-07-24    | Multi-line deferred type syntax
+| 2023-07-24    | UTI:  Bounds & Keywords & Multi-line deferred type syntax
 | 2023-08-07    | *No meeting*      
 | 2023-08-14    | *No meeting*       
 | 2023-08-21    | Logical requirements (maybe intrinsics)
