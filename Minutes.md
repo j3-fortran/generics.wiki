@@ -1,4 +1,58 @@
+# 2023-17-03
+
+## Attendees
+  - Tom
+  - Brad
+  - Magne
+
+Useful discussion about our options for dealing with strong concepts as it relates to the _values_ of deferred constants.
+
+We came up with the 4 positions below to debate/decide at the next meeting.  I am advocating for option (1) which is safer and backward compatible with (2a) and (2b).  Option (3) is just to round out the spectrum.
+
+### Case (1):  Extreme limitations on use of deferred constants.
+
+   1. Deferred constants are _not_ const-expressions
+   2. Deferred constants can be used as KIND, RANK, and LEN (as can const-expressions)
+   3. Cannot use inquiry function on entities with deferred characteristics in a specification expression
+   4. Possibly allow logical expression requirements for improved error messages.
+      - New UTI: Logical expressions with deferred constants are not const expressions ...
+
+### Case (2a):  Different const expressions (syntax) are different values inside template
+  1. Deferred constants _are_ const expressions
+  2. Deferred expressions with different syntax are different values within template.
+     - E.g., N+1 /= 1+N
+  3. Can use inquiry functions on deferred entities in specification expressions.
+
+```f90 
+        real, rank(N) :: x
+        real, rank(M) :: y
+        real, rank(rank(x)+rank(y)) :: z ! not M+N 
+        real, rank(rank(y)+rank(x)) :: t ! not N+M (nor M+N)
+
+        real :: x(N)
+        real, rank(size(x)) :: y ! not rank(N)
+```
+
+###    Case (2b): Much, much harder on compiler, but friendlier to user
+    1. Deferred constants _are_ const expressions
+    2. Deferred expressions with different syntax are different values within template
+        - Simple substitution is not "different"
+```f90
+        real, rank(N) :: x
+        real, rank(M) :: y
+        real, rank(rank(x)+rank(y)) :: z ! is M+N 
+        real, rank(rank(y)+rank(x)) :: t ! is N+M, not M+N
+        real, rank(rank(z)) :: u ! is M+N
+
+        real :: x(N)
+        real, rank(size(x)) :: y! rank N?
+```
+###    Case (3):  Strong concepts do not apply with deferred rank/kind
+
+
+----
 # 2023-07-03
+
 
 ## Attendees
   - Tom 
