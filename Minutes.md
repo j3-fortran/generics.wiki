@@ -71,6 +71,7 @@ We briefly discussed "simplified templates"  (new syntax fro single procedure us
 
 ## Note 2 - 2 meetings the week following.   The usual Monday telecon and a special Tuesday evening telecon with Hideto to discuss succinct instantiations of a template with multiple argument lists.
 
+----
 # 2023-06-26
 
 * Initial schedule/prioritization of work items
