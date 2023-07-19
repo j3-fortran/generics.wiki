@@ -1,3 +1,18 @@
+# 2023-18-03  Special meeting with Hideto
+
+## Attendees
+  - Tom
+  - Brad
+  - Hideto
+
+Hideto provided slides that show his proposed approach for simple overloading of procedures.   Brad demonstrated analogous examples using current (and some half-baked) syntax for templates.
+
+(In my opinion) The existing examples do not show benefit for having multiple approaches here.   More complicated/realistic examples should be explored to see if there are differentiating details.
+
+Both approaches have some challenges in terms of how the multiple kind/types are to be expressed.     In Hideto's case, we suspect they are solvable, but may not be quite as succinct as his current proposal.  (PDTs with multiple kind parameters break the existing syntax we think.)    
+
+----
+
 # 2023-17-03
 
 ## Attendees
