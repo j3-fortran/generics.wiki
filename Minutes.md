@@ -1,4 +1,18 @@
-# 2023-18-03  Special meeting with Hideto
+# 2023-07-24 Mostly values of deferred constants again
+
+## Attendees
+  - Tom
+  - Brad
+  - Magne
+  - Mark
+
+Did not reach consensus on how to handle deferred constants in context of strong concepts.  Useful discussion and more examples.  Still a spread of opinions on case 1 vs case 2a vs case 2b ...
+
+Updated schedule ...
+
+Fortran example file will be sent out in email.
+
+# 2023-07-18  Special meeting with Hideto
 
 ## Attendees
   - Tom
@@ -13,7 +27,7 @@ Both approaches have some challenges in terms of how the multiple kind/types are
 
 ----
 
-# 2023-17-03
+# 2023-07-17
 
 ## Attendees
   - Tom
@@ -68,7 +82,7 @@ We came up with the 4 positions below to debate/decide at the next meeting.  I a
 
 
 ----
-# 2023-07-03
+# 2023-03-07
 
 
 ## Attendees
