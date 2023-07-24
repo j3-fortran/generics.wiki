@@ -32,6 +32,8 @@ We came up with the 4 positions below to debate/decide at the next meeting.  I a
    4. Possibly allow logical expression requirements for improved error messages.
       - New UTI: Logical expressions with deferred constants are not const expressions ...
 
+   Partial workarounds for users are to have multiple deferred constants.  E.g., if N+1 is needed, introduce NP1 deferred constant and use that.
+
 ### Case (2a):  Different const expressions (syntax) are different values inside template
   1. Deferred constants _are_ const expressions
   2. Deferred expressions with different syntax are different values within template.
