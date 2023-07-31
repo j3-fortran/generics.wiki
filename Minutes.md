@@ -1,3 +1,18 @@
+# 2023-07-31 Finally back to bounds and keywords for deferred arguments
+
+## Attendees
+  - Tom
+  - Brad
+  - Magne
+  - Mark
+  - Lorri
+
+1. We had consensus to pursue option (2a) with regard to deferred expressions
+   - 2 deferred expressions have the same value only if they are identical expressions
+   - Deferred expressions can only be used in limited cases (not everywhere a const expression can be used)
+   - Possibly do not need a constraint on inquiry function of deferred entities aside from stating that these are deferred expressions themselves.
+2. We did real work on the BNF for consistency among ultimate specifications for deferred arguments.   New section 3.1.3 is in place in the updated syntax paper on this site.
+
 # 2023-07-24 Mostly values of deferred constants again
 
 ## Attendees
