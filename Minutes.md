@@ -13,6 +13,8 @@
    - Possibly do not need a constraint on inquiry function of deferred entities aside from stating that these are deferred expressions themselves.
 2. We did real work on the BNF for consistency among ultimate specifications for deferred arguments.   New section 3.1.3 is in place in the updated syntax paper on this site.
 
+----
+
 # 2023-07-24 Mostly values of deferred constants again
 
 ## Attendees
