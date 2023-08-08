@@ -1,3 +1,39 @@
+# 2023-07-07 Discussion on enabling polymorphic deferred types
+
+## Attendees
+  - Tom
+  - Damian
+  - Magne
+  - Mark
+  - Lorri
+  - Arjen
+
+We discussed 3 approaches to enabling use of CLASS(T) in templates.
+
+1. New syntax   `CLASS, DEFERRED :: T`
+2. New intrinsic requirement:   `REQUIRE IS_EXTENSIBLE(T)`
+3. Code transformation with polymorphic designation coming from the INSTANTIATE statement:
+   `INSTANTIATE tmpl(..., CLASS(T), ...)`
+
+Option 3 is the most powerful as it can allow a single template to work for both polymorphic and non polymorphic cases.  But has several drawbacks:
+     - Hard for the vendors (at least one on record stating "We wouldn't do that.")
+     - Somewhat confusing to developers and users - interfaces "lie"
+     - Likely that there would be certain situations where the appropriate transformation is not well defined.  E.g., if the user intends an array of base type, the automatic code transformation would create an array of wrapped allocatable items.
+
+The decision between (1) and (2) somewhat depends on how many intrinsic requirements are going to be introduced.  If none, then (1) is clearly preferable.  If multiple, then maybe (2) is desirable.
+
+This led to a sizable discussion about related intrinsic requirements, and in particular something like
+```
+REQUIRES NON_AMBIGUOUS_OVERLOAD(T, U)
+```
+The intent would be for this to be used when a template defines a generic name that is ambiguous when 2 deferred types are the same.   Using it would nominally enable the vendor to provide a clear error message when someone tries:
+```
+INSTANTIATE tmpl(integer, integer)
+```
+
+Action items:
+  - Tom will prepare a relatively complete implementation of a container that uses 2 templates.  The 1st is non polymorphic and the 2nd is polymorphic but leverages the 1st.   The idea/hope is to hand to Ondrej to explore issues.
+
 # 2023-07-31 Finally back to bounds and keywords for deferred arguments
 
 ## Attendees
