@@ -1,4 +1,26 @@
-# 2023-07-07 Discussion on enabling polymorphic deferred types
+# 2023-08-21  Discussion on logical requirements
+
+## Attendees
+ - Tom
+ - Brad
+ - Lorri
+ - Magne
+ - Damian
+
+Magne observed that most use cases for logical requirements do not really help the compiler to make a better error message.  Or rather, a compiler can already make a good error message just by processing the code.   This bumps the priority down.  We agreed to defer logical requirements for now.
+
+Some discussion also ventured into intrinsic requirements, but we agreed to defer these for now.
+
+We then segued into support for deferred types with components and PDT's.  Some ideas put forward, but I reminded everyone that we had already agreed to defer this feature until the subsequent standard.
+
+Finally we circled back to the use of `CLASS, DEFERRED :: T` for polymorphic templates.     Tom agreed to at least sketch a bit further for polymorphic keys and values for map/dictionary container for next meeting.
+
+Next meeting is not until:  September 11.
+
+
+----------
+
+# 2023-08-07 Discussion on enabling polymorphic deferred types
 
 ## Attendees
   - Tom
