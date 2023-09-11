@@ -1,3 +1,19 @@
+# 2023-09-11  Discussion on exporting operators from templates
+
+## Attendees
+ - Tom
+ - Brad
+ - Lorri
+ - Mark
+ - Magne
+ - Damian
+
+We identified that there is really only one problematic case.   If a template exports an _intrinsic_ operator that has a specific procedure with all arguments either of deferred type or intrinsic type, then instantiations with intrinsic types will collide with intrinsic operators.     We are not aware of any well-motivated use case that would expose this issue, but ... users are clever.
+
+There is no issue here about what is legal vs illegal, but rather whether we want to catch the potential problem when compiling the template or accept a later more obscure error on the instantiate statement.  We have tentatively decided to add a constraint to catch this within the template - again with the philosophy of maximizing backward compatibility going forward.   
+
+------------
+
 # 2023-08-21  Discussion on logical requirements
 
 ## Attendees
