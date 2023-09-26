@@ -1,3 +1,18 @@
+# 2023-09-25  Updated syntax paper for polymorphic deferred entities and constraints on use of deferred constants
+
+## Attendees
+ - Tom
+ - Brad
+ - Mark
+ - Lorrie
+ - Magne
+
+We suspect more work is needed for deferred constants.   
+
+There was also some discussion about amending our position paper on exporting intrinsic operators to include restrictions one exporting generics.
+
+--------
+
 # 2023-09-11  Discussion on exporting operators from templates
 
 ## Attendees
