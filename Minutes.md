@@ -1,10 +1,37 @@
+# 2023-10-02 Miscellaneous topics
+
+## Attendees
+ - Tom
+ - Brad
+ - Magne
+ - Mark
+ - Lorri
+ - Jon
+
+1. Discussed again just what constraints we might want on generic names exported from templates.   No consensus yet exists.    Options:
+   - do nothing  (error at instantiation)
+   - complicated constraint that disallows problematic cases
+   - simple constraint that disallows wider swatch of cases
+   - disallow generic names entirely, and let users deal with managing generic names outside of template
+
+2. Long/nested templates   Some plausible use cases with current syntax are ugly in that inner templates are "in-the-middle" of the outer templates leading do non-Fortranic file structure.  Considered remedies:
+   - simple include statement
+   - preprocessor include statement
+   - "subtemplates"  (appear to be circular at best)
+   - allow template declarations in CONTAINS section.   This seems to help more than one might think at first glance.    Some consensus appeared to be forming around this option.
+
+3. We agreed that Tom would clean up the syntax paper intro slightly and upload to meet the 2 week rule.
+
+
+-----------------
+
 # 2023-09-25  Updated syntax paper for polymorphic deferred entities and constraints on use of deferred constants
 
 ## Attendees
  - Tom
  - Brad
  - Mark
- - Lorrie
+ - Lorri
  - Magne
 
 We suspect more work is needed for deferred constants.   
