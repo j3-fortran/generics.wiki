@@ -12,6 +12,30 @@
 
 Unless otherwise stated, all meetings are at 13:00 ET.  Special times will be arranged to include Japanese colleagues on selected topics.)
 
+## Lead up to meeting 232 (Berkeley)
+
+| Week          | Agenda     
+| ------------- | -----------
+|  Nov 20 | Edits to existing syntax
+|  Nov 27 | Support for deep nesting and long templates
+|  Dec 04 | Simple instantiations
+|  Dec 11 | Update existing requirementns and specs papers
+|  Dec 18 | Looped instantiations
+|  Dec 25 | no meeting (holiday)
+|  Jan 01  | no meeting (holiday)
+|  Jan 08  | Long argument lists
+|  Jan 15  | no meeting (holiday)
+|  Jan 22  | Automatic generic names
+|  Jan 29  | Edits
+|  Feb 05  | Edits
+|  Feb 12  | Edits
+|  Feb 19  | Edits
+
+
+----
+
+## Lead up to meeting 231 (virtual)
+
 | Week          | Agenda     
 | ------------- | -----------
 | 2023-07-03    | UTI:  Bounds & Keywords
