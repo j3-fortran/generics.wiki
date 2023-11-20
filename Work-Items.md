@@ -1,5 +1,17 @@
+## Lead up to meeting 232 (Berkeley)
 
-## On deck
+1. Edits to syntax paper
+2. Misplaced template procedures - deep nesting
+3. Long argument lists
+4. Simple instantiations
+5. "Looped" instantiations (ala smart macros)
+6. Containers and Iterators
+   - requirements paper
+7. Update existing requirements and specs papers
+8. Start on edits?
+
+
+## Lead up to meeting 231 (virtual)
 
 1. UTI (with direction from plenary)
    - Bounds
