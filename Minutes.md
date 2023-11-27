@@ -1,3 +1,26 @@
+# 2023-11-27 Long/nested templates
+
+## Attendees
+ - Tom
+ - Brad
+ - Lorri (briefly)
+
+
+## Discussion
+Brad and I re-examined options for dealing with long templates.  Here are the 4 alternatives considered:
+ 1. templates go in CONTAINS section of host scope (mentioned at last meeting)
+ 2. template procedures as analogs to (sub) module procedures.
+   - Limitation is that it can only "escape" one level of hosting.
+ 3. subtemplate analog of submodule
+   - simple case in same hosting scope does not provide much bang.
+   - extending to be in entirely separate scope seems to be fundamentally flawed.  Either defers some compilation to link stage or requires overly strict order of compilation.
+ 4. include files - not as bad as you might think
+
+
+## Actions
+  - Brad will draft a paper summarizing
+
+---------------------
 # 2023-11-20 Updating syntax paper
 
 ## Attendees
