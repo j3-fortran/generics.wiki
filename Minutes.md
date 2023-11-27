@@ -1,3 +1,19 @@
+# 2023-11-20 Updating syntax paper
+
+## Attendees
+ - Tom
+ - Brad
+ - Magne
+ - Lorri
+ - Jon
+ - ?? I think there may have been another.  Apologies.
+
+We made some progress on updating the full syntax paper based upon smaller papers from meeting 230.
+
+https://github.com/j3-fortran/generics/blob/main/J3-Papers/generic_syntax_paper_for_meeting_231.txt
+
+---------------------
+
 # 2023-10-02 Miscellaneous topics
 
 ## Attendees
