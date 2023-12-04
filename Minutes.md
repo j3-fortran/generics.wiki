@@ -1,3 +1,23 @@
+# 2023-12-04 Long/nested templates
+
+## Attendees
+ - Tom
+ - Brad
+ - Lorri
+ - Jon
+ - Magne
+ - Mark
+ - Aury
+
+## Discussion
+
+
+Lots of discussion on how to deal with complex nested templates.     Main focus was on allowing "nested" templates which would reside in the some module but would not syntactically appears inside their host template.  syntax like  `template(host_tmpl) subtmpl(<params>)`.
+Other discussion was on allowing inner template procedures to appear in the CONTAINS section of the host template.    Either or both could be pursued.
+
+We concluded with a brief discussion about syntax for simplified instantiation of procedures.   At one extreme we would only support cases where the template parameters can be inferred from the procedure arguments.   This would generally require procedures to be passed as dummy arguments rather than as template parameters and would not support cases where additional intermediate types are needed but not exposed in the procedure interface.    More complex cases would required extra syntax and would beg for new characters "{}" to be used.  (Which then begs the consistency with other template work.)
+
+-------------
 # 2023-11-27 Long/nested templates
 
 ## Attendees
