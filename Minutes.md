@@ -11,7 +11,11 @@
 
 ## Discussion
 
-* 
+* We continued to kick around ideas about how to allow template procedures to be defined "elsewhere"   Still lots of problems but a straw poll indicated that everyone still wants to pursue a solution in that direction.
+* Separate discussion on simplified instantiations.  Here there was some general agreement that things could be made to work.
+  - The largest struggle was over whether simplified template subroutines and template functions would have a separate name.  Such a name would enable backward-compatible migration to more complex templates. (Brad)
+  - Strong desire to introduce additional characters to separate template parameters from argument list.   Options include curly braces and even 2 character combos like "(<" and ">)" (which technically would not be new characters at that point.)  Straw vote material for plenary surely.
+
 
 -------
 # 2023-12-04 Long/nested templates
