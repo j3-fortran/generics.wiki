@@ -19,7 +19,7 @@ Unless otherwise stated, all meetings are at 13:00 ET.  Special times will be ar
 |  Nov 20 | Edits to existing syntax
 |  Nov 27 | Support for deep nesting and long templates
 |  Dec 04 | Simple instantiations
-|  Dec 11 | Update existing requirementns and specs papers
+|  Dec 11 | Update existing requirements and specs papers
 |  Dec 18 | Looped instantiations
 |  Dec 25 | no meeting (holiday)
 |  Jan 01  | no meeting (holiday)
