@@ -3,6 +3,22 @@
 ## Attendees
  - Tom
  - Brad
+ - Jon
+ - Magne
+ - Aury
+ - Eric Schweitz
+ - Mark
+
+## Discussion
+
+* 
+
+-------
+# 2023-12-04 Long/nested templates
+
+## Attendees
+ - Tom
+ - Brad
  - Lorri
  - Jon
  - Magne
