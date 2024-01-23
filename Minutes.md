@@ -1,3 +1,19 @@
+# 2024-01-22 Implementability
+
+## Attendees
+ - Tom
+ - Brad
+ - Jon
+ - Magne
+ - Aury
+ - Mark
+ - Damian
+
+## Discussion
+
+A small amount of discussion about simplified templates, but most discussion was about whether additional constraints are necessary to reduce the complexity of processor analysis of source code.  E.g., can INSTANTIATE reference procedures that are defined later in the module.  Sort of went in a big circle as it was found (a) not to be as hard as originally thought and (b) desirable subcases (instantiation inside of module procedure) would create the pain anyway.
+-----------------------
+
 # 2024-01-08 Simplified templates (cont'd)
 
 ## Attendees
