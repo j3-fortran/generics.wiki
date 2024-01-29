@@ -1,3 +1,31 @@
+# 2024-01-29 Simplifide templates
+
+## Attendees
+ - Tom
+ - Brad
+ - Lorri
+ - Magne
+ - Aury
+ - Mark
+ - Damian
+
+## Discussion
+
+We went over examples prepared by Aury showing simplified template syntax as well as some variations for full templates.
+
+
+One major decision was to exclude any inference of template arguments based on actual arguments for now.   This really only works when a template procedure only has type parameters, and the number of such use cases is actually rather small.  (SWAP, REVERSE, TRANSPOSE, FINDLOC, etc.)
+
+We generally like the idea of moving procedures provided by a regular template into the CONTAINS section of the host program unit.  Solves the "long template" issue.  Syntax for nested cases seems robust.
+
+The issue of long argument lists was also discussed, but we are tabling that until after Feb meeting as we are behind.
+
+Next week we should proceed with 2 info papers:
+
+- Simplified syntax
+- Moving template procedures to CONTAINS section of host program unit.
+
+-----------------------
 # 2024-01-22 Implementability
 
 ## Attendees
