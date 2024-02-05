@@ -1,4 +1,20 @@
-# 2024-01-29 Simplifide templates
+# 2024-02-05 STPs and DTPs
+
+
+## Attendees
+ - Tom
+ - Brad
+ - Lorri
+ - Aury
+ - Mark
+
+## Discussion
+
+Brad and Aury provided draft papers for requirements and specs on STPs and DTPs.   In subgroup we further refined the papers.   STP's seems done and DTP's is close.   Am going to upload STP to J3.
+
+-----------------------
+
+# 2024-01-29 Simplified templates
 
 ## Attendees
  - Tom
