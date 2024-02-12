@@ -1,3 +1,20 @@
+# 2024-02-12 STPs and DTPs
+
+
+## Attendees
+ - Tom
+ - Brad
+ - Aury
+ - Mark
+ - Magne
+ - Damian
+
+## Discussion
+
+Finished up paper on detached template procedures (now 106).  Added syntax straw vote to simplified template procedures (now 105r1).
+Uploaded old main syntax paper (now 107).
+
+-----------------------
 # 2024-02-05 STPs and DTPs
 
 
