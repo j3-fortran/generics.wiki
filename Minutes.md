@@ -1,24 +1,45 @@
-# 2024-03-11 Planning
+# 2024-04-01 Work on syntax paper
 
 
 ## Attendees
  - Tom
  - Brad
- - Magne
- - Aury
  - Damian
  - Jon
+ - Mark
 
 ## Discussion
 
-* General agreement that we would split syntax paper into smaller chunks in the hopes that pieces will pass at next J3 meeting.
+Eliminated remaining UTI's but found a new one because we edited some things in 2 places.
 
-* Consensus that we would drop explicit support for containers for F202y.  Powerful containers and iterators are already possible with templates - we just lose some suggestive syntax.  Intent is to return to this in F203x.
 
-* Aury suggested that alternative approach might be better.  Much discussion about how we ended up where we are and why some variants had been rejected.
+# 2024-04-01 Work on syntax paper
 
-* Aury agreed to prepare a tutorial for meeting in 4 weeks that covered realistic examples with some sort of pseudo code.
 
+## Attendees
+ - Tom
+ - Brad
+ - Damian
+ - Jon
+ - Mark
+
+## Discussion
+
+Eliminated remaining UTI's but found a new one because we edited some things in 2 places.
+
+
+-----------------------
+# 2024-03-24 Syntax paper
+
+
+## Attendees
+ - Tom
+ - Brad
+???  (did not keep notes)
+
+## Discussion
+
+Eliminated some UTIs
 
 -----------------------
 # 2024-03-11 Syntax paper edits
