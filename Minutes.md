@@ -13,21 +13,6 @@
 Eliminated remaining UTI's but found a new one because we edited some things in 2 places.
 
 
-# 2024-04-01 Work on syntax paper
-
-
-## Attendees
- - Tom
- - Brad
- - Damian
- - Jon
- - Mark
-
-## Discussion
-
-Eliminated remaining UTI's but found a new one because we edited some things in 2 places.
-
-
 -----------------------
 # 2024-03-24 Syntax paper
 
