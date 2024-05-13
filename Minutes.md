@@ -1,3 +1,17 @@
+# 2024-05-06 Minor changes to the now split syntax paper
+
+
+## Attendees
+ - Tom
+ - Brad
+ - Aury
+ - Magne
+ - Damian
+
+## Discussion
+
+
+-----------------------
 # 2024-04-01 Work on syntax paper
 
 
